@@ -6,7 +6,7 @@
 - I have strong concurrency fundamentals and can design non-trivial database schemas/consistent and secure APIs.
 - Learning about FP, CPUs, OS, Parallelism, Compilers, Networking, Browsers, Databases, Distributed Systems, HPC, etc.
 - I’m looking to collaborate on anything that interests/bothers me. Even if it means working with an unfamiliar stack.
-- How to reach me: jayaswalprateek@gmail.com or https://x.com/JayaswalPrateek
+- How to reach me: jayaswalprateek@gmail.com or https://www.linkedin.com/in/jayaswalprateek/
 
 <!---
 JayaswalPrateek/JayaswalPrateek is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
